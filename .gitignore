@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Captures and exports (may contain private data)
+captures/
+clickweft-*/
+user-journey*.png
+user-journey*.drawio
+user-journey*.md
+user-journey*.pdf
+user-journey*.html
+user-journey*.docx
+user-journey*_images/
+*.tmp
+*.clickweft
+*.log
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
