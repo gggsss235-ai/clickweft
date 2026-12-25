@@ -58,7 +58,7 @@ edit and export.
 Requires Windows 10 or 11 and Python 3.10 or newer.
 
 ```powershell
-git clone https://github.com/<gggsss235-ai>/clickweft.git
+git clone https://github.com/gggsss235-ai/clickweft.git
 cd clickweft
 python install/install_requirement.py --venv
 .venv\Scripts\python.exe main.py
