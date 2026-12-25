@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ClickWeft logo">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#161A2E"/>
+  <!-- thread linking the two screens -->
+  <path d="M238 148 H357 V230" fill="none" stroke="#8B93B8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 316 H274" fill="none" stroke="#8B93B8" stroke-width="18" stroke-linecap="round"/>
+  <!-- screen 1 -->
+  <rect x="72" y="92" width="166" height="112" rx="22" fill="#6C7BFF"/>
+  <rect x="94" y="114" width="70" height="14" rx="7" fill="#FFFFFF"/>
+  <!-- screen 2 -->
+  <rect x="274" y="230" width="166" height="112" rx="22" fill="#2FD9B9"/>
+  <rect x="296" y="252" width="70" height="14" rx="7" fill="#FFFFFF"/>
+  <!-- click ripple and cursor -->
+  <circle cx="190" cy="316" r="44" fill="none" stroke="#FF5C7A" stroke-width="16"/>
+  <polygon points="190,316 190,440 220,412 242,460 274,446 252,400 294,398" fill="#FFFFFF" stroke="#161A2E" stroke-width="10" stroke-linejoin="round"/>
+</svg>

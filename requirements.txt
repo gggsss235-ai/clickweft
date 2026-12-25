@@ -1,0 +1,19 @@
+# Runtime
+customtkinter>=6.0,<7
+mss>=10.2,<12
+pynput>=1.8,<2
+Pillow>=11.0
+
+# Offline text recognition for "Smart blur" (uses the OCR engine built into Windows 10/11).
+# Small, local-only packages. Optional: without them everything else works and Smart blur
+# falls back to dragging a blur over an area.
+winrt-runtime>=3.2; sys_platform == "win32"
+winrt-Windows.Foundation>=3.2; sys_platform == "win32"
+winrt-Windows.Foundation.Collections>=3.2; sys_platform == "win32"
+winrt-Windows.Globalization>=3.2; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging>=3.2; sys_platform == "win32"
+winrt-Windows.Media.Ocr>=3.2; sys_platform == "win32"
+winrt-Windows.Storage.Streams>=3.2; sys_platform == "win32"
+
+# Building the standalone .exe
+pyinstaller>=6.10
